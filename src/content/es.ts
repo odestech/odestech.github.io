@@ -243,7 +243,7 @@ const es: Dict = {
         },
         {
           q: "¿Dónde está ODES y cómo puedo contactarla?",
-          a: "Shanghai Odes Technology Co., Ltd., Room 712-596, Floor 7, No. 400 Zhejiang Middle Rd, Huangpu District, Shanghái 200001, China. Correo info@odestech.cn, teléfono +86 177 1787 6827. Puede escribirnos en español.",
+          a: "Shanghai Odes Technology Co., Ltd., Room 712, Floor 7, No. 400 Zhejiang Middle Rd, Huangpu District, Shanghái 200001, China. Correo info@odestech.cn, teléfono +86 177 1787 6827. Puede escribirnos en español.",
         },
       ],
     },
@@ -280,7 +280,7 @@ const es: Dict = {
         rows: [
           ["Razón social", "Shanghai Odes Technology Co., Ltd."],
           ["Marca", "ODES Technology"],
-          ["Domicilio registrado", "Room 712-596, Floor 7, No. 400 Zhejiang Middle Rd, Huangpu District, Shanghái 200001, China"],
+          ["Domicilio registrado", "Room 712, Floor 7, No. 400 Zhejiang Middle Rd, Huangpu District, Shanghái 200001, China"],
           ["Sectores", "Farmacéutica y ciencias de la vida; energía, químicos y materiales"],
           ["Mercados", "América Latina, Estados Unidos y otros mercados exigentes"],
           ["Correo", "info@odestech.cn"],
