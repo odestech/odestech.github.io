@@ -45,7 +45,7 @@ const pt: Dict = {
   },
 
   footer: {
-    tagline: "Suprimento e exportação a partir da China para refino, química e setor farmacêutico",
+    tagline: "Suprimento e exportação a partir da China de IFA, reagentes de laboratório, químicos de refino e peças de reposição",
     sectors: "Setores",
     company: "Empresa",
     contact: "Contato",
@@ -202,14 +202,14 @@ const pt: Dict = {
   pages: {
     home: {
       meta: {
-        title: "Químicos de refino, IFA e peças de reposição da China | ODES",
+        title: "IFA, reagentes, químicos de refino e peças da China | ODES",
         description:
-          "A ODES, em Xangai, fornece catalisadores e químicos de refino, IFA e peças de reposição de fabricantes chineses qualificados, com documentos de exportação.",
+          "A ODES, em Xangai, fornece IFA, reagentes, químicos de refino, consumíveis e peças de fabricantes chineses qualificados, com documentos de exportação.",
       },
       hero: {
         eyebrow: "XANGAI · SUPRIMENTO E EXPORTAÇÃO A PARTIR DA CHINA",
-        line1: "Suprimento na China de",
-        line2: "químicos de refino, IFA",
+        line1: "Da China: IFA, reagentes,",
+        line2: "químicos de refino",
         line3: "e peças de reposição.",
         sub: "A ODES (Shanghai ODES Technology Co., Ltd.) qualifica fabricantes chineses, revisa sua especificação antes de cotar e prepara os documentos de exportação que seu importador vai pedir — para refinarias, plantas químicas, indústrias farmacêuticas e compradores no Brasil, nos Estados Unidos e em outros mercados exigentes.",
         primary: "Conhecer os dois setores",
@@ -289,14 +289,14 @@ const pt: Dict = {
 
     business: {
       meta: {
-        title: "Químicos de refino, IFA e peças — Negócios | ODES",
+        title: "IFA, reagentes, químicos de refino — Negócios | ODES",
         description:
           "Dois setores de suprimento: farmacêutico e ciências da vida, e catalisadores de refino, químicos de processo, materiais funcionais e componentes de planta.",
       },
       crumb: "Negócios",
       hero: {
         eyebrow: "NOSSOS NEGÓCIOS",
-        title: "Químicos de refino, IFA e peças de reposição.",
+        title: "IFA, reagentes de laboratório, químicos de refino e peças de reposição.",
         lead: "A ODES atua em dois setores. Ambos se apoiam na mesma base: fabricantes chineses qualificados, revisão da especificação antes da cotação, documentação de exportação preparada para o mercado de destino e inspeção independente antes do embarque.",
       },
     },
@@ -425,9 +425,9 @@ const pt: Dict = {
 
     contact: {
       meta: {
-        title: "Contato — Cotação de químicos de refino e IFA | ODES",
+        title: "Contato — IFA, reagentes e químicos de refino | ODES",
         description:
-          "Fale com a ODES Technology em Xangai para cotar químicos de refino, IFA e peças de reposição. Escreva para info@odestech.cn ou use o formulário.",
+          "Fale com a ODES Technology em Xangai para cotar IFA, reagentes, químicos de refino e peças de reposição. Escreva para info@odestech.cn ou use o formulário.",
       },
       crumb: "Contato",
       hero: {

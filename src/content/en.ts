@@ -48,7 +48,7 @@ const en = {
   },
 
   footer: {
-    tagline: "China sourcing and export for refining, chemicals and pharma",
+    tagline: "China sourcing and export for APIs, research reagents, refinery chemicals and plant spares",
     sectors: "Sectors",
     company: "Company",
     contact: "Contact",
@@ -205,15 +205,15 @@ const en = {
   pages: {
     home: {
       meta: {
-        title: "Refinery Chemicals, APIs & Plant Spares from China | ODES",
+        title: "APIs, Reagents, Refinery Chemicals & Plant Spares | ODES",
         description:
-          "Shanghai-based ODES sources refinery catalysts, process chemicals, APIs and plant spares from qualified Chinese manufacturers, export documents included.",
+          "Shanghai-based ODES sources APIs, research reagents, refinery chemicals, consumables and plant spares from qualified Chinese makers, export documents included.",
       },
       hero: {
         eyebrow: "SHANGHAI · CHINA SOURCING & EXPORT",
-        line1: "China sourcing for",
-        line2: "refinery chemicals, APIs",
-        line3: "and plant spares.",
+        line1: "APIs, research reagents,",
+        line2: "refinery chemicals",
+        line3: "and spares from China.",
         sub: "ODES (Shanghai ODES Technology Co., Ltd.) qualifies Chinese manufacturers, reviews your specification before quoting, and prepares the export documents your importer will ask for — for refiners, chemical plants, pharmaceutical companies and procurement agents in the United States and other high-standard markets.",
         primary: "Explore the two sectors",
         secondary: "Send an Enquiry",
@@ -292,14 +292,14 @@ const en = {
 
     business: {
       meta: {
-        title: "Core Business: Refinery Chemicals, APIs & Spares | ODES",
+        title: "Core Business: APIs, Reagents, Refinery Chemicals | ODES",
         description:
           "Two sourcing sectors: pharmaceuticals and life sciences, and refining catalysts, process chemicals, functional materials and plant components.",
       },
       crumb: "Core Business",
       hero: {
         eyebrow: "CORE BUSINESS",
-        title: "Refinery chemicals, APIs and plant spares.",
+        title: "APIs, research reagents, refinery chemicals and plant spares.",
         lead: "ODES works in two sectors. Both run on the same base: qualified Chinese manufacturers, specification review before a quotation goes out, export documentation written for the destination market, and third-party inspection before the goods leave.",
       },
     },
@@ -428,9 +428,9 @@ const en = {
 
     contact: {
       meta: {
-        title: "Contact ODES — Quotes for Refinery Chemicals & APIs",
+        title: "Contact ODES — Quotes for APIs, Reagents, Refinery Chemicals",
         description:
-          "Contact ODES Technology in Shanghai for quotations on refinery chemicals, APIs and plant spares. Email info@odestech.cn or use the enquiry form.",
+          "Contact ODES Technology in Shanghai for quotes on APIs, research reagents, refinery chemicals and plant spares. Email info@odestech.cn or use the enquiry form.",
       },
       crumb: "Contact",
       hero: {

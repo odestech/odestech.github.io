@@ -44,7 +44,7 @@ const fr: Dict = {
   },
 
   footer: {
-    tagline: "Approvisionnement et export depuis la Chine pour le raffinage, la chimie et la pharmacie",
+    tagline: "Approvisionnement et export depuis la Chine : principes actifs, réactifs de laboratoire, chimie de raffinage et pièces de rechange",
     sectors: "Secteurs",
     company: "Société",
     contact: "Contact",
@@ -201,15 +201,15 @@ const fr: Dict = {
   pages: {
     home: {
       meta: {
-        title: "Catalyseurs, chimie de raffinage et principes actifs | ODES",
+        title: "Principes actifs, réactifs, chimie de raffinage | ODES",
         description:
-          "ODES (Shanghai) fournit catalyseurs, chimie de raffinage, principes actifs et pièces de rechange de fabricants chinois qualifiés, avec documents d'export.",
+          "ODES (Shanghai) fournit principes actifs, réactifs, chimie de raffinage, consommables et pièces de fabricants chinois qualifiés, avec documents d'export.",
       },
       hero: {
         eyebrow: "SHANGHAI · APPROVISIONNEMENT ET EXPORT DEPUIS LA CHINE",
-        line1: "Approvisionnement en Chine :",
-        line2: "chimie de raffinage, principes actifs",
-        line3: "et pièces de rechange.",
+        line1: "Principes actifs, réactifs,",
+        line2: "chimie de raffinage",
+        line3: "et pièces depuis la Chine.",
         sub: "ODES (Shanghai ODES Technology Co., Ltd.) qualifie les fabricants chinois, revoit votre spécification avant de chiffrer et prépare les documents d'exportation que demandera votre importateur — pour les raffineries, usines chimiques, laboratoires pharmaceutiques et acheteurs hors de Chine.",
         primary: "Découvrir les deux secteurs",
         secondary: "Demander un devis",
@@ -288,14 +288,14 @@ const fr: Dict = {
 
     business: {
       meta: {
-        title: "Raffinage, principes actifs et pièces — Activités | ODES",
+        title: "Principes actifs, réactifs, raffinage — Activités | ODES",
         description:
           "Deux secteurs : pharmacie et sciences de la vie ; catalyseurs de raffinage, produits chimiques de procédé, matériaux fonctionnels et composants d'usine.",
       },
       crumb: "Activités",
       hero: {
         eyebrow: "NOS ACTIVITÉS",
-        title: "Chimie de raffinage, principes actifs et pièces de rechange.",
+        title: "Principes actifs, réactifs de laboratoire, chimie de raffinage et pièces de rechange.",
         lead: "ODES travaille dans deux secteurs. Tous deux reposent sur la même base : des fabricants chinois qualifiés, une revue de la spécification avant devis, des documents d'exportation établis pour le marché de destination et une inspection par un tiers avant l'expédition.",
       },
     },
@@ -424,9 +424,9 @@ const fr: Dict = {
 
     contact: {
       meta: {
-        title: "Contact — Devis raffinage et principes actifs | ODES",
+        title: "Contact — Devis principes actifs, réactifs, raffinage | ODES",
         description:
-          "Contactez ODES à Shanghai pour un devis : chimie de raffinage, principes actifs, pièces de rechange. Écrivez à info@odestech.cn ou via le formulaire.",
+          "Contactez ODES à Shanghai pour un devis : principes actifs, réactifs, chimie de raffinage, pièces de rechange. Écrivez à info@odestech.cn ou via le formulaire.",
       },
       crumb: "Contact",
       hero: {
