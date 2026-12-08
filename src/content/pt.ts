@@ -208,9 +208,9 @@ const pt: Dict = {
       },
       hero: {
         eyebrow: "XANGAI · SUPRIMENTO E EXPORTAÇÃO A PARTIR DA CHINA",
-        line1: "Da China: IFA, reagentes,",
+        line1: "IFA, reagentes,",
         line2: "químicos de refino",
-        line3: "e peças de reposição.",
+        line3: "e peças da China.",
         sub: "A ODES (Shanghai ODES Technology Co., Ltd.) qualifica fabricantes chineses, revisa sua especificação antes de cotar e prepara os documentos de exportação que seu importador vai pedir — para refinarias, plantas químicas, indústrias farmacêuticas e compradores no Brasil, nos Estados Unidos e em outros mercados exigentes.",
         primary: "Conhecer os dois setores",
         secondary: "Solicitar cotação",
