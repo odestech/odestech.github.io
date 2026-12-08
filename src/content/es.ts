@@ -46,7 +46,7 @@ const es: Dict = {
   },
 
   footer: {
-    tagline: "Abastecimiento y exportación desde China para refinación, química y farmacéutica",
+    tagline: "Abastecimiento y exportación desde China de API, reactivos de laboratorio, químicos de refinería y repuestos",
     sectors: "Sectores",
     company: "Empresa",
     contact: "Contacto",
@@ -203,15 +203,15 @@ const es: Dict = {
   pages: {
     home: {
       meta: {
-        title: "Químicos de refinería, API y repuestos desde China | ODES",
+        title: "API, reactivos, químicos de refinería y repuestos | ODES",
         description:
-          "Desde Shanghái, ODES abastece catalizadores y químicos de refinería, API y repuestos de fabricantes chinos calificados, con documentos de exportación.",
+          "Desde Shanghái, ODES abastece API, reactivos, químicos de refinería, consumibles y repuestos de fabricantes chinos calificados, con documentos de exportación.",
       },
       hero: {
         eyebrow: "SHANGHÁI · ABASTECIMIENTO Y EXPORTACIÓN DESDE CHINA",
-        line1: "Abastecimiento en China de",
-        line2: "químicos de refinería, API",
-        line3: "y repuestos de planta.",
+        line1: "API, reactivos,",
+        line2: "químicos de refinería",
+        line3: "y repuestos desde China.",
         sub: "ODES (Shanghai ODES Technology Co., Ltd.) califica fabricantes chinos, revisa su especificación antes de cotizar y prepara los documentos de exportación que pedirá su importador — para refinerías, plantas químicas, laboratorios farmacéuticos y agentes de compras en América Latina, Estados Unidos y otros mercados exigentes.",
         primary: "Ver los dos sectores",
         secondary: "Solicitar cotización",
@@ -290,14 +290,14 @@ const es: Dict = {
 
     business: {
       meta: {
-        title: "Químicos de refinería, API y repuestos — Negocio | ODES",
+        title: "API, reactivos, químicos de refinería — Negocio | ODES",
         description:
           "Dos sectores: farmacéutica y ciencias de la vida; y catalizadores de refinación, químicos de proceso, materiales funcionales y componentes de planta.",
       },
       crumb: "Negocio",
       hero: {
         eyebrow: "NUESTRO NEGOCIO",
-        title: "Químicos de refinería, API y repuestos de planta.",
+        title: "API, reactivos de laboratorio, químicos de refinería y repuestos de planta.",
         lead: "ODES trabaja en dos sectores. Ambos se apoyan en la misma base: fabricantes chinos calificados, revisión de la especificación antes de cotizar, documentación de exportación preparada para el mercado de destino e inspección de terceros antes del embarque.",
       },
     },
@@ -426,9 +426,9 @@ const es: Dict = {
 
     contact: {
       meta: {
-        title: "Contacto — Cotice químicos de refinería y API | ODES",
+        title: "Contacto — API, reactivos y químicos de refinería | ODES",
         description:
-          "Contacte a ODES Technology en Shanghái para cotizar químicos de refinería, API y repuestos. Escriba a info@odestech.cn o use el formulario de consulta.",
+          "Contacte a ODES en Shanghái para cotizar API, reactivos de laboratorio, químicos de refinería y repuestos. Escriba a info@odestech.cn o use el formulario.",
       },
       crumb: "Contacto",
       hero: {
