@@ -50,7 +50,7 @@ const es: Dict = {
     sectors: "Sectores",
     company: "Empresa",
     contact: "Contacto",
-    rights: "Shanghai Odes Technology Co., Ltd. Todos los derechos reservados.",
+    rights: "Shanghai ODES Technology Co., Ltd. Todos los derechos reservados.",
   },
 
   facts: [
@@ -212,14 +212,14 @@ const es: Dict = {
         line1: "Abastecimiento en China de",
         line2: "químicos de refinería, API",
         line3: "y repuestos de planta.",
-        sub: "ODES (Shanghai Odes Technology Co., Ltd.) califica fabricantes chinos, revisa su especificación antes de cotizar y prepara los documentos de exportación que pedirá su importador — para refinerías, plantas químicas, laboratorios farmacéuticos y agentes de compras en América Latina, Estados Unidos y otros mercados exigentes.",
+        sub: "ODES (Shanghai ODES Technology Co., Ltd.) califica fabricantes chinos, revisa su especificación antes de cotizar y prepara los documentos de exportación que pedirá su importador — para refinerías, plantas químicas, laboratorios farmacéuticos y agentes de compras en América Latina, Estados Unidos y otros mercados exigentes.",
         primary: "Ver los dos sectores",
         secondary: "Solicitar cotización",
       },
       faq: [
         {
           q: "¿Qué hace ODES?",
-          a: "ODES (Shanghai Odes Technology Co., Ltd.) es una empresa de comercio y servicios técnicos con sede en Shanghái. Abastece productos farmacéuticos, químicos de refinación y de proceso, y repuestos de planta de fabricantes chinos calificados, y los exporta a compradores fuera de China, con documentación de exportación e inspección de terceros incluidas.",
+          a: "ODES (Shanghai ODES Technology Co., Ltd.) es una empresa de comercio y servicios técnicos con sede en Shanghái. Abastece productos farmacéuticos, químicos de refinación y de proceso, y repuestos de planta de fabricantes chinos calificados, y los exporta a compradores fuera de China, con documentación de exportación e inspección de terceros incluidas.",
         },
         {
           q: "¿Qué productos puede abastecer ODES desde China?",
@@ -243,22 +243,22 @@ const es: Dict = {
         },
         {
           q: "¿Dónde está ODES y cómo puedo contactarla?",
-          a: "Shanghai Odes Technology Co., Ltd., Room 712-596, Floor 7, No. 400 Zhejiang Middle Rd, Huangpu District, Shanghái 200001, China. Correo info@odestech.cn, teléfono +86 177 1787 6827. Puede escribirnos en español.",
+          a: "Shanghai ODES Technology Co., Ltd., Room 712, Floor 7, No. 400 Zhejiang Middle Rd, Huangpu District, Shanghái 200001, China. Correo info@odestech.cn, teléfono +86 177 1787 6827. Puede escribirnos en español.",
         },
       ],
     },
 
     about: {
       meta: {
-        title: "Nosotros — Shanghai Odes Technology Co., Ltd. | ODES",
+        title: "Nosotros — Shanghai ODES Technology Co., Ltd. | ODES",
         description:
-          "Shanghai Odes Technology Co., Ltd. es un holding de Shanghái dedicado al comercio, el abastecimiento y la colaboración industrial transfronteriza.",
+          "Shanghai ODES Technology Co., Ltd. es un holding de Shanghái dedicado al comercio, el abastecimiento y la colaboración industrial transfronteriza.",
       },
       crumb: "Nosotros",
       hero: {
         eyebrow: "SOBRE ODES",
         title: "Su contraparte en China.",
-        lead: "ODES — Shanghai Odes Technology Co., Ltd. — es una empresa holding enfocada en el comercio y la colaboración industrial transfronteriza desde China.",
+        lead: "ODES — Shanghai ODES Technology Co., Ltd. — es una empresa holding enfocada en el comercio y la colaboración industrial transfronteriza desde China.",
       },
       body: [
         "Desde Shanghái, conectamos la capacidad manufacturera y técnica de China con compradores que necesitan una contraparte en el terreno: alguien que pueda calificar una planta, leer una especificación y entregar los documentos que pedirá el agente de aduanas del importador.",
@@ -278,9 +278,9 @@ const es: Dict = {
         eyebrow: "DATOS DE LA EMPRESA",
         title: "Datos registrales",
         rows: [
-          ["Razón social", "Shanghai Odes Technology Co., Ltd."],
+          ["Razón social", "Shanghai ODES Technology Co., Ltd."],
           ["Marca", "ODES Technology"],
-          ["Domicilio registrado", "Room 712-596, Floor 7, No. 400 Zhejiang Middle Rd, Huangpu District, Shanghái 200001, China"],
+          ["Domicilio registrado", "Room 712, Floor 7, No. 400 Zhejiang Middle Rd, Huangpu District, Shanghái 200001, China"],
           ["Sectores", "Farmacéutica y ciencias de la vida; energía, químicos y materiales"],
           ["Mercados", "América Latina, Estados Unidos y otros mercados exigentes"],
           ["Correo", "info@odestech.cn"],

@@ -52,7 +52,7 @@ const en = {
     sectors: "Sectors",
     company: "Company",
     contact: "Contact",
-    rights: "Shanghai Odes Technology Co., Ltd. All rights reserved.",
+    rights: "Shanghai ODES Technology Co., Ltd. All rights reserved.",
   },
 
   facts: [
@@ -214,14 +214,14 @@ const en = {
         line1: "China sourcing for",
         line2: "refinery chemicals, APIs",
         line3: "and plant spares.",
-        sub: "ODES (Shanghai Odes Technology Co., Ltd.) qualifies Chinese manufacturers, reviews your specification before quoting, and prepares the export documents your importer will ask for — for refiners, chemical plants, pharmaceutical companies and procurement agents in the United States and other high-standard markets.",
+        sub: "ODES (Shanghai ODES Technology Co., Ltd.) qualifies Chinese manufacturers, reviews your specification before quoting, and prepares the export documents your importer will ask for — for refiners, chemical plants, pharmaceutical companies and procurement agents in the United States and other high-standard markets.",
         primary: "Explore the two sectors",
         secondary: "Send an Enquiry",
       },
       faq: [
         {
           q: "What does ODES do?",
-          a: "ODES (Shanghai Odes Technology Co., Ltd.) is a Shanghai-based trading and technical services company. It sources pharmaceutical products, refinery and process chemicals, and plant spare parts from qualified Chinese manufacturers and exports them to buyers in the United States and other markets, with export documentation and third-party inspection included.",
+          a: "ODES (Shanghai ODES Technology Co., Ltd.) is a Shanghai-based trading and technical services company. It sources pharmaceutical products, refinery and process chemicals, and plant spare parts from qualified Chinese manufacturers and exports them to buyers in the United States and other markets, with export documentation and third-party inspection included.",
         },
         {
           q: "Which products can ODES source from China?",
@@ -245,22 +245,22 @@ const en = {
         },
         {
           q: "Where is ODES located and how can I contact it?",
-          a: "Shanghai Odes Technology Co., Ltd., Room 712-596, Floor 7, No. 400 Zhejiang Middle Rd, Huangpu District, Shanghai 200001, China. Email info@odestech.cn or call +86 177 1787 6827.",
+          a: "Shanghai ODES Technology Co., Ltd., Room 712, Floor 7, No. 400 Zhejiang Middle Rd, Huangpu District, Shanghai 200001, China. Email info@odestech.cn or call +86 177 1787 6827.",
         },
       ],
     },
 
     about: {
       meta: {
-        title: "About ODES — Shanghai Odes Technology Co., Ltd.",
+        title: "About ODES — Shanghai ODES Technology Co., Ltd.",
         description:
-          "Shanghai Odes Technology Co., Ltd. is a holding company for China–US trade, sourcing and cross-border industrial collaboration, based in Shanghai.",
+          "Shanghai ODES Technology Co., Ltd. is a holding company for China–US trade, sourcing and cross-border industrial collaboration, based in Shanghai.",
       },
       crumb: "About",
       hero: {
         eyebrow: "ABOUT ODES",
         title: "A counterparty on the ground in China.",
-        lead: "ODES — Shanghai Odes Technology Co., Ltd. — is a holding company focused on China–US trade and cross-border industrial collaboration.",
+        lead: "ODES — Shanghai ODES Technology Co., Ltd. — is a holding company focused on China–US trade and cross-border industrial collaboration.",
       },
       body: [
         "Based in Shanghai and facing the United States and other high-standard overseas markets, we connect China's manufacturing and technical capability with buyers who need a counterparty on the ground: one that can qualify a factory, read a specification, and produce the documents an importer's customs broker will ask for.",
@@ -280,9 +280,9 @@ const en = {
         eyebrow: "COMPANY DETAILS",
         title: "Registered details",
         rows: [
-          ["Registered name", "Shanghai Odes Technology Co., Ltd."],
+          ["Registered name", "Shanghai ODES Technology Co., Ltd."],
           ["Brand", "ODES Technology"],
-          ["Registered office", "Room 712-596, Floor 7, No. 400 Zhejiang Middle Rd, Huangpu District, Shanghai 200001, China"],
+          ["Registered office", "Room 712, Floor 7, No. 400 Zhejiang Middle Rd, Huangpu District, Shanghai 200001, China"],
           ["Sectors", "Pharmaceuticals and life sciences; energy, chemicals and materials"],
           ["Markets served", "United States and other high-standard overseas markets"],
           ["Email", "info@odestech.cn"],
