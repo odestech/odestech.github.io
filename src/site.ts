@@ -28,7 +28,7 @@ export const LANG_META: Record<Lang, { label: string; name: string; hreflang: st
 export const ORG = {
   brand: "ODES Technology",
   shortName: "ODES",
-  legalName: { en: "Shanghai Odes Technology Co., Ltd.", zh: "上海奥得斯科技有限公司", es: "Shanghai Odes Technology Co., Ltd.", fr: "Shanghai Odes Technology Co., Ltd.", pt: "Shanghai Odes Technology Co., Ltd." },
+  legalName: { en: "Shanghai ODES Technology Co., Ltd.", zh: "上海奥得斯科技有限公司", es: "Shanghai ODES Technology Co., Ltd.", fr: "Shanghai ODES Technology Co., Ltd.", pt: "Shanghai ODES Technology Co., Ltd." },
   email: "info@odestech.cn",
   phone: "+86-177-1787-6827",
   phoneDisplay: "+86 177 1787 6827",

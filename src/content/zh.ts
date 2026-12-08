@@ -189,7 +189,7 @@ const zh: Dict = {
       hero: {
         eyebrow: "关于 ODES",
         title: "您在中国的在地对手方。",
-        lead: "ODES —— 上海奥得斯科技有限公司（Shanghai Odes Technology Co., Ltd.）—— 是一家专注于中美贸易与跨境产业协作的控股公司。",
+        lead: "ODES —— 上海奥得斯科技有限公司（Shanghai ODES Technology Co., Ltd.）—— 是一家专注于中美贸易与跨境产业协作的控股公司。",
       },
       body: [
         "公司立足上海，面向美国及其他高标准海外市场，把中国的制造与技术能力对接给需要一个在地对手方的买家：能审厂、能读懂规格书、能拿出进口方报关行会索要的那套单证。",
@@ -209,7 +209,7 @@ const zh: Dict = {
         eyebrow: "公司信息",
         title: "注册信息",
         rows: [
-          ["注册名称", "上海奥得斯科技有限公司（Shanghai Odes Technology Co., Ltd.）"],
+          ["注册名称", "上海奥得斯科技有限公司（Shanghai ODES Technology Co., Ltd.）"],
           ["品牌", "ODES Technology"],
           ["注册地址", "上海市黄浦区浙江中路 400 号 7 楼 712 室（邮编 200001）"],
           ["业务板块", "医药与生命科学；能源化工与材料"],

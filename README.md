@@ -1,6 +1,6 @@
 # odestech.cn
 
-Website of ODES Technology (Shanghai Odes Technology Co., Ltd.).
+Website of ODES Technology (Shanghai ODES Technology Co., Ltd.).
 
 - **Stack**: Vite + React 19 + Tailwind CSS 4. Every route is prerendered to static HTML at build time (`scripts/prerender.mjs`) and hydrated in the browser, so crawlers and AI answer engines read full content without running JavaScript.
 - **Languages** (display order): English `/`, Spanish (Latin America) `/es/`, French `/fr/`, Portuguese (Brazil) `/pt/`, Chinese `/zh/`, linked with `hreflang`.
