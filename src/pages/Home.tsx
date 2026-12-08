@@ -22,9 +22,9 @@ export default function Home({ lang, t }: PageProps) {
               <p className="section-label">{h.eyebrow}</p>
             </div>
             <h1 className="h-display hero-in hero-in-2">
-              {h.line1}
+              <span className="text-brand">{h.line1}</span>
               <br />
-              <span className="text-brand">{h.line2}</span>
+              {h.line2}
               <br />
               {h.line3}
             </h1>
